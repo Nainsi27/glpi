@@ -1,0 +1,241 @@
+[2025-10-06 15:22:09] glpiphplog.WARNING: Test logger  
+[2025-10-08 11:18:11] glpiphplog.WARNING:   *** PHP Warning (2): mysqli::real_connect(): (HY000/2002): No connection could be made because the target machine actively refused it.
+ in D:\nainsixampp\xampp\htdocs\glpi\src\DBmysql.php at line 250
+  Backtrace :
+  src\DBmysql.php:250                                mysqli->real_connect()
+  src\DBmysql.php:209                                DBmysql->connect()
+  src\DBConnection.php:416                           DBmysql->__construct()
+  src\DBConnection.php:511                           DBConnection::switchToMaster()
+  inc\config.php:131                                 DBConnection::establishDBConnection()
+  inc\includes.php:58                                include_once()
+  ajax\notifications_ajax.php:36                     include()
+  
+[2025-10-08 18:11:22] glpiphplog.WARNING:   *** PHP Warning (2): mysqli::real_connect(): (HY000/2002): No connection could be made because the target machine actively refused it.
+ in D:\nainsixampp\xampp\htdocs\glpi\src\DBmysql.php at line 250
+  Backtrace :
+  src\DBmysql.php:250                                mysqli->real_connect()
+  src\DBmysql.php:209                                DBmysql->connect()
+  src\DBConnection.php:416                           DBmysql->__construct()
+  src\DBConnection.php:511                           DBConnection::switchToMaster()
+  inc\config.php:131                                 DBConnection::establishDBConnection()
+  inc\includes.php:58                                include_once()
+  ajax\notifications_ajax.php:36                     include()
+  
+[2025-10-09 11:54:21] glpiphplog.WARNING:   *** PHP User Warning (512): Usage of "utf8_unicode_ci" charset/collation detected, should be "utf8mb4_unicode_ci" in D:\nainsixampp\xampp\htdocs\glpi\src\DBmysql.php at line 2137
+  Backtrace :
+  src\DBmysql.php:2137                               trigger_error()
+  src\DBmysql.php:386                                DBmysql->checkForDeprecatedTableOptions()
+  src\DBmysql.php:348                                DBmysql->doQuery()
+  plugins\singlesignon\hook.php:245                  DBmysql->query()
+  src\Plugin.php:955                                 plugin_singlesignon_install()
+  front\plugin.form.php:51                           Plugin->install()
+  
+[2025-10-09 11:54:21] glpiphplog.WARNING:   *** PHP User Warning (512): Usage of signed integers in primary or foreign keys is discouraged, please use unsigned integers instead in `glpi_plugin_singlesignon_providers`.`id`. in D:\nainsixampp\xampp\htdocs\glpi\src\DBmysql.php at line 2175
+  Backtrace :
+  src\DBmysql.php:2175                               trigger_error()
+  src\DBmysql.php:386                                DBmysql->checkForDeprecatedTableOptions()
+  src\DBmysql.php:348                                DBmysql->doQuery()
+  plugins\singlesignon\hook.php:245                  DBmysql->query()
+  src\Plugin.php:955                                 plugin_singlesignon_install()
+  front\plugin.form.php:51                           Plugin->install()
+  
+[2025-10-09 11:54:21] glpiphplog.WARNING:   *** PHP User Warning (512): Usage of "utf8_unicode_ci" charset/collation detected, should be "utf8mb4_unicode_ci" in D:\nainsixampp\xampp\htdocs\glpi\src\DBmysql.php at line 2137
+  Backtrace :
+  src\DBmysql.php:2137                               trigger_error()
+  src\DBmysql.php:386                                DBmysql->checkForDeprecatedTableOptions()
+  src\DBmysql.php:348                                DBmysql->doQuery()
+  plugins\singlesignon\hook.php:298                  DBmysql->query()
+  src\Plugin.php:955                                 plugin_singlesignon_install()
+  front\plugin.form.php:51                           Plugin->install()
+  
+[2025-10-09 11:54:21] glpiphplog.WARNING:   *** PHP User Warning (512): Usage of "utf8_unicode_ci" charset/collation detected, should be "utf8mb4_unicode_ci" in D:\nainsixampp\xampp\htdocs\glpi\src\DBmysql.php at line 2137
+  Backtrace :
+  src\DBmysql.php:2137                               trigger_error()
+  src\DBmysql.php:386                                DBmysql->checkForDeprecatedTableOptions()
+  src\DBmysql.php:348                                DBmysql->doQuery()
+  plugins\singlesignon\hook.php:310                  DBmysql->query()
+  src\Plugin.php:955                                 plugin_singlesignon_install()
+  front\plugin.form.php:51                           Plugin->install()
+  
+[2025-10-09 11:54:21] glpiphplog.WARNING:   *** PHP User Warning (512): Usage of signed integers in primary or foreign keys is discouraged, please use unsigned integers instead in `glpi_plugin_singlesignon_providers_users`.`id`. in D:\nainsixampp\xampp\htdocs\glpi\src\DBmysql.php at line 2175
+  Backtrace :
+  src\DBmysql.php:2175                               trigger_error()
+  src\DBmysql.php:386                                DBmysql->checkForDeprecatedTableOptions()
+  src\DBmysql.php:348                                DBmysql->doQuery()
+  plugins\singlesignon\hook.php:310                  DBmysql->query()
+  src\Plugin.php:955                                 plugin_singlesignon_install()
+  front\plugin.form.php:51                           Plugin->install()
+  
+[2025-10-13 11:33:20] glpiphplog.CRITICAL:   *** Uncaught Exception Error: Call to undefined function Safe\define() in D:\nainsixampp\xampp\htdocs\glpi\plugins\datainjection\setup.php at line 34
+  Backtrace :
+  src\Plugin.php:1957                                include_once()
+  src\Plugin.php:1959                                Plugin->{closure}()
+  src\Plugin.php:1874                                Plugin->loadPluginSetupFile()
+  src\Plugin.php:550                                 Plugin->getInformationsFromDirectory()
+  src\Plugin.php:819                                 Plugin->getPluginInformation()
+  src\Plugin.php:603                                 Plugin->getNewInfoAndDirBasedOnOldName()
+  src\Plugin.php:538                                 Plugin->checkPluginState()
+  front\marketplace.php:43                           Plugin->checkStates()
+  
+[2025-10-13 11:33:50] glpiphplog.CRITICAL:   *** Uncaught Exception Error: Call to undefined function Safe\define() in D:\nainsixampp\xampp\htdocs\glpi\plugins\datainjection\setup.php at line 34
+  Backtrace :
+  src\Plugin.php:1957                                include_once()
+  src\Plugin.php:1959                                Plugin->{closure}()
+  src\Plugin.php:1874                                Plugin->loadPluginSetupFile()
+  src\Plugin.php:550                                 Plugin->getInformationsFromDirectory()
+  src\Plugin.php:819                                 Plugin->getPluginInformation()
+  src\Plugin.php:603                                 Plugin->getNewInfoAndDirBasedOnOldName()
+  src\Plugin.php:538                                 Plugin->checkPluginState()
+  front\marketplace.php:43                           Plugin->checkStates()
+  
+[2025-10-13 11:34:34] glpiphplog.CRITICAL:   *** Uncaught Exception Error: Call to undefined function Safe\define() in D:\nainsixampp\xampp\htdocs\glpi\plugins\datainjection\setup.php at line 34
+  Backtrace :
+  src\Plugin.php:1957                                include_once()
+  src\Plugin.php:1959                                Plugin->{closure}()
+  src\Plugin.php:1874                                Plugin->loadPluginSetupFile()
+  src\Plugin.php:550                                 Plugin->getInformationsFromDirectory()
+  src\Plugin.php:819                                 Plugin->getPluginInformation()
+  src\Plugin.php:603                                 Plugin->getNewInfoAndDirBasedOnOldName()
+  src\Plugin.php:538                                 Plugin->checkPluginState()
+  front\marketplace.php:43                           Plugin->checkStates()
+  
+[2025-10-13 11:37:18] glpiphplog.CRITICAL:   *** Uncaught Exception Error: Call to undefined function Safe\define() in D:\nainsixampp\xampp\htdocs\glpi\plugins\datainjection\setup.php at line 34
+  Backtrace :
+  src\Plugin.php:1957                                include_once()
+  src\Plugin.php:1959                                Plugin->{closure}()
+  src\Plugin.php:1874                                Plugin->loadPluginSetupFile()
+  src\Plugin.php:550                                 Plugin->getInformationsFromDirectory()
+  src\Plugin.php:819                                 Plugin->getPluginInformation()
+  src\Plugin.php:603                                 Plugin->getNewInfoAndDirBasedOnOldName()
+  src\Plugin.php:538                                 Plugin->checkPluginState()
+  front\marketplace.php:43                           Plugin->checkStates()
+  
+[2025-10-13 11:38:14] glpiphplog.CRITICAL:   *** Uncaught Exception Error: Call to undefined function Safe\define() in D:\nainsixampp\xampp\htdocs\glpi\plugins\datainjection\setup.php at line 34
+  Backtrace :
+  src\Plugin.php:1957                                include_once()
+  src\Plugin.php:1959                                Plugin->{closure}()
+  src\Plugin.php:1874                                Plugin->loadPluginSetupFile()
+  src\Plugin.php:550                                 Plugin->getInformationsFromDirectory()
+  src\Plugin.php:819                                 Plugin->getPluginInformation()
+  src\Plugin.php:603                                 Plugin->getNewInfoAndDirBasedOnOldName()
+  src\Plugin.php:538                                 Plugin->checkPluginState()
+  front\marketplace.php:43                           Plugin->checkStates()
+  
+[2025-10-13 11:38:25] glpiphplog.CRITICAL:   *** Uncaught Exception Error: Call to undefined function Safe\define() in D:\nainsixampp\xampp\htdocs\glpi\plugins\datainjection\setup.php at line 34
+  Backtrace :
+  src\Plugin.php:1957                                include_once()
+  src\Plugin.php:1959                                Plugin->{closure}()
+  src\Plugin.php:1874                                Plugin->loadPluginSetupFile()
+  src\Plugin.php:550                                 Plugin->getInformationsFromDirectory()
+  src\Plugin.php:819                                 Plugin->getPluginInformation()
+  src\Plugin.php:603                                 Plugin->getNewInfoAndDirBasedOnOldName()
+  src\Plugin.php:538                                 Plugin->checkPluginState()
+  front\marketplace.php:43                           Plugin->checkStates()
+  
+[2025-10-13 11:38:42] glpiphplog.CRITICAL:   *** Uncaught Exception Error: Call to undefined function Safe\define() in D:\nainsixampp\xampp\htdocs\glpi\plugins\datainjection\setup.php at line 34
+  Backtrace :
+  src\Plugin.php:1957                                include_once()
+  src\Plugin.php:1959                                Plugin->{closure}()
+  src\Plugin.php:1874                                Plugin->loadPluginSetupFile()
+  src\Plugin.php:550                                 Plugin->getInformationsFromDirectory()
+  src\Plugin.php:819                                 Plugin->getPluginInformation()
+  src\Plugin.php:603                                 Plugin->getNewInfoAndDirBasedOnOldName()
+  src\Plugin.php:538                                 Plugin->checkPluginState()
+  front\marketplace.php:43                           Plugin->checkStates()
+  
+[2025-10-13 11:41:09] glpiphplog.CRITICAL:   *** Uncaught Exception Error: Call to undefined function Safe\define() in D:\nainsixampp\xampp\htdocs\glpi\plugins\datainjection\setup.php at line 34
+  Backtrace :
+  src\Plugin.php:1957                                include_once()
+  src\Plugin.php:1959                                Plugin->{closure}()
+  src\Plugin.php:1874                                Plugin->loadPluginSetupFile()
+  src\Plugin.php:550                                 Plugin->getInformationsFromDirectory()
+  src\Plugin.php:819                                 Plugin->getPluginInformation()
+  src\Plugin.php:603                                 Plugin->getNewInfoAndDirBasedOnOldName()
+  src\Plugin.php:538                                 Plugin->checkPluginState()
+  front\marketplace.php:43                           Plugin->checkStates()
+  
+[2025-10-13 11:41:21] glpiphplog.CRITICAL:   *** Uncaught Exception Error: Call to undefined function Safe\define() in D:\nainsixampp\xampp\htdocs\glpi\plugins\datainjection\setup.php at line 34
+  Backtrace :
+  src\Plugin.php:1957                                include_once()
+  src\Plugin.php:1959                                Plugin->{closure}()
+  src\Plugin.php:1874                                Plugin->loadPluginSetupFile()
+  src\Plugin.php:550                                 Plugin->getInformationsFromDirectory()
+  src\Plugin.php:819                                 Plugin->getPluginInformation()
+  src\Plugin.php:603                                 Plugin->getNewInfoAndDirBasedOnOldName()
+  src\Plugin.php:538                                 Plugin->checkPluginState()
+  front\marketplace.php:43                           Plugin->checkStates()
+  
+[2025-10-13 11:48:21] glpiphplog.CRITICAL:   *** Uncaught Exception Error: Call to undefined function Safe\define() in D:\nainsixampp\xampp\htdocs\glpi\plugins\datainjection\setup.php at line 34
+  Backtrace :
+  src\Plugin.php:1957                                include_once()
+  src\Plugin.php:1959                                Plugin->{closure}()
+  src\Plugin.php:1874                                Plugin->loadPluginSetupFile()
+  src\Plugin.php:550                                 Plugin->getInformationsFromDirectory()
+  src\Plugin.php:819                                 Plugin->getPluginInformation()
+  src\Plugin.php:603                                 Plugin->getNewInfoAndDirBasedOnOldName()
+  src\Plugin.php:538                                 Plugin->checkPluginState()
+  front\plugin.php:43                                Plugin->checkStates()
+  
+[2025-10-13 12:08:03] glpiphplog.CRITICAL:   *** Uncaught Exception Error: Call to undefined function Safe\define() in D:\nainsixampp\xampp\htdocs\glpi\plugins\datainjection\setup.php at line 34
+  Backtrace :
+  src\Plugin.php:1957                                include_once()
+  src\Plugin.php:1959                                Plugin->{closure}()
+  src\Plugin.php:1874                                Plugin->loadPluginSetupFile()
+  src\Plugin.php:550                                 Plugin->getInformationsFromDirectory()
+  src\Plugin.php:819                                 Plugin->getPluginInformation()
+  src\Plugin.php:603                                 Plugin->getNewInfoAndDirBasedOnOldName()
+  src\Plugin.php:538                                 Plugin->checkPluginState()
+  front\marketplace.php:43                           Plugin->checkStates()
+  
+[2025-10-13 12:09:24] glpiphplog.CRITICAL:   *** Uncaught Exception Error: Call to undefined function Safe\define() in D:\nainsixampp\xampp\htdocs\glpi\plugins\datainjection\setup.php at line 34
+  Backtrace :
+  src\Plugin.php:1957                                include_once()
+  src\Plugin.php:1959                                Plugin->{closure}()
+  src\Plugin.php:1874                                Plugin->loadPluginSetupFile()
+  src\Plugin.php:550                                 Plugin->getInformationsFromDirectory()
+  src\Plugin.php:819                                 Plugin->getPluginInformation()
+  src\Plugin.php:603                                 Plugin->getNewInfoAndDirBasedOnOldName()
+  src\Plugin.php:538                                 Plugin->checkPluginState()
+  front\marketplace.php:43                           Plugin->checkStates()
+  
+[2025-10-14 06:41:52] glpiphplog.WARNING:   *** PHP Warning (2): mysqli::real_connect(): (HY000/1130): Host 'localhost' is not allowed to connect to this MariaDB server in D:\nainsixampp\xampp\htdocs\glpi\src\DBmysql.php at line 250
+  Backtrace :
+  src\DBmysql.php:250                                mysqli->real_connect()
+  src\DBmysql.php:209                                DBmysql->connect()
+  src\DBConnection.php:416                           DBmysql->__construct()
+  src\DBConnection.php:511                           DBConnection::switchToMaster()
+  inc\config.php:131                                 DBConnection::establishDBConnection()
+  inc\includes.php:58                                include_once()
+  plugins\singlesignon\front\provider.php:28         include()
+  
+[2025-10-14 06:43:32] glpiphplog.WARNING:   *** PHP Warning (2): mysqli::real_connect(): (HY000/1130): Host 'localhost' is not allowed to connect to this MariaDB server in D:\nainsixampp\xampp\htdocs\glpi\src\DBmysql.php at line 250
+  Backtrace :
+  src\DBmysql.php:250                                mysqli->real_connect()
+  src\DBmysql.php:209                                DBmysql->connect()
+  src\DBConnection.php:416                           DBmysql->__construct()
+  src\DBConnection.php:511                           DBConnection::switchToMaster()
+  inc\config.php:131                                 DBConnection::establishDBConnection()
+  inc\includes.php:58                                include_once()
+  plugins\singlesignon\front\provider.php:28         include()
+  
+[2025-10-14 06:43:49] glpiphplog.WARNING:   *** PHP Warning (2): mysqli::real_connect(): (HY000/1130): Host 'localhost' is not allowed to connect to this MariaDB server in D:\nainsixampp\xampp\htdocs\glpi\src\DBmysql.php at line 250
+  Backtrace :
+  src\DBmysql.php:250                                mysqli->real_connect()
+  src\DBmysql.php:209                                DBmysql->connect()
+  src\DBConnection.php:416                           DBmysql->__construct()
+  src\DBConnection.php:511                           DBConnection::switchToMaster()
+  inc\config.php:131                                 DBConnection::establishDBConnection()
+  inc\includes.php:58                                include_once()
+  plugins\singlesignon\front\provider.php:28         include()
+  
+[2025-11-03 10:43:29] glpiphplog.WARNING:   *** PHP Warning (2): mysqli::real_connect(): (HY000/2002): No connection could be made because the target machine actively refused it.
+ in D:\nainsixampp\xampp\htdocs\glpi\src\DBmysql.php at line 250
+  Backtrace :
+  src\DBmysql.php:250                                mysqli->real_connect()
+  src\DBmysql.php:209                                DBmysql->connect()
+  src\DBConnection.php:416                           DBmysql->__construct()
+  src\DBConnection.php:511                           DBConnection::switchToMaster()
+  inc\config.php:131                                 DBConnection::establishDBConnection()
+  inc\includes.php:58                                include_once()
+  ajax\notifications_ajax.php:36                     include()
+  

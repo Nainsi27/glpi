@@ -1,0 +1,126 @@
+2025-10-08 10:41:45 [21@IL-HOI-279]
+Warning: an email was undeliverable to user1.indore@jaipuria.ac.in with 5 retries remaining. Message: [GLPI #0000002] New ticket Laptop stuck mostly, Error: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2025-10-08 10:41:46 [21@IL-HOI-279]
+Warning: an email was undeliverable to user3.indore@jaipuria.ac.in with 5 retries remaining. Message: [GLPI #0000002] New ticket Laptop stuck mostly, Error: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2025-10-08 13:27:42 [23@IL-HOI-279]
+Warning: an email was undeliverable to user1.indore@jaipuria.ac.in with 4 retries remaining. Message: [GLPI #0000002] New ticket Laptop stuck mostly, Error: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2025-10-08 13:27:43 [23@IL-HOI-279]
+Warning: an email was undeliverable to user3.indore@jaipuria.ac.in with 4 retries remaining. Message: [GLPI #0000002] New ticket Laptop stuck mostly, Error: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2025-10-08 13:27:44 [23@IL-HOI-279]
+Warning: an email was undeliverable to user1.indore@jaipuria.ac.in with 5 retries remaining. Message: [GLPI #0000003] New ticket Laptop unable to connect wired mouse , Error: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2025-10-08 13:27:44 [23@IL-HOI-279]
+Warning: an email was undeliverable to user3.indore@jaipuria.ac.in with 5 retries remaining. Message: [GLPI #0000003] New ticket Laptop unable to connect wired mouse , Error: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2025-10-08 13:27:45 [23@IL-HOI-279]
+Warning: an email was undeliverable to technician1.indore@jaipuria.ac.in with 5 retries remaining. Message: [GLPI #0000003] New user in assignees Laptop unable to connect wired mouse , Error: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2025-10-09 08:19:57 [23@IL-HOI-279]
+Warning: an email was undeliverable to user1.indore@jaipuria.ac.in with 3 retries remaining. Message: [GLPI #0000002] New ticket Laptop stuck mostly, Error: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2025-10-09 08:19:58 [23@IL-HOI-279]
+Warning: an email was undeliverable to user3.indore@jaipuria.ac.in with 3 retries remaining. Message: [GLPI #0000002] New ticket Laptop stuck mostly, Error: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2025-10-09 08:19:59 [23@IL-HOI-279]
+Warning: an email was undeliverable to user1.indore@jaipuria.ac.in with 4 retries remaining. Message: [GLPI #0000003] New ticket Laptop unable to connect wired mouse , Error: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2025-10-09 08:20:00 [23@IL-HOI-279]
+Warning: an email was undeliverable to user3.indore@jaipuria.ac.in with 4 retries remaining. Message: [GLPI #0000003] New ticket Laptop unable to connect wired mouse , Error: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2025-10-09 08:20:01 [23@IL-HOI-279]
+Warning: an email was undeliverable to technician1.indore@jaipuria.ac.in with 4 retries remaining. Message: [GLPI #0000003] New user in assignees Laptop unable to connect wired mouse , Error: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2025-10-09 08:20:02 [23@IL-HOI-279]
+Warning: an email was undeliverable to nancypandey6870@gmail.com with 5 retries remaining. Message: [GLPI #0000003] New followup Laptop unable to connect wired mouse , Error: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2025-10-09 08:20:02 [23@IL-HOI-279]
+Warning: an email was undeliverable to nancypandey6870@gmail.com with 5 retries remaining. Message: [GLPI #0000003] Ticket solved Laptop unable to connect wired mouse , Error: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2025-10-09 11:50:04 [11@IL-HOI-279]
+Warning: an email was undeliverable to nancypandey6870@gmail.com with 5 retries remaining. Message: [GLPI #0000003] Closing of the ticket Laptop unable to connect wired mouse , Error: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2025-10-09 11:50:05 [11@IL-HOI-279]
+Warning: an email was undeliverable to nancypandey6870@gmail.com with 5 retries remaining. Message: [GLPI #0000003] New followup Laptop unable to connect wired mouse , Error: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2025-10-09 11:50:06 [11@IL-HOI-279]
+Warning: an email was undeliverable to user1.indore@jaipuria.ac.in with 2 retries remaining. Message: [GLPI #0000002] New ticket Laptop stuck mostly, Error: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2025-10-09 11:50:07 [11@IL-HOI-279]
+Warning: an email was undeliverable to user3.indore@jaipuria.ac.in with 2 retries remaining. Message: [GLPI #0000002] New ticket Laptop stuck mostly, Error: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2025-10-09 11:50:08 [11@IL-HOI-279]
+Warning: an email was undeliverable to user1.indore@jaipuria.ac.in with 3 retries remaining. Message: [GLPI #0000003] New ticket Laptop unable to connect wired mouse , Error: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2025-10-09 11:50:09 [11@IL-HOI-279]
+Warning: an email was undeliverable to user3.indore@jaipuria.ac.in with 3 retries remaining. Message: [GLPI #0000003] New ticket Laptop unable to connect wired mouse , Error: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2025-10-09 11:50:09 [11@IL-HOI-279]
+Warning: an email was undeliverable to technician1.indore@jaipuria.ac.in with 3 retries remaining. Message: [GLPI #0000003] New user in assignees Laptop unable to connect wired mouse , Error: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2025-10-09 11:50:10 [11@IL-HOI-279]
+Warning: an email was undeliverable to nancypandey6870@gmail.com with 4 retries remaining. Message: [GLPI #0000003] New followup Laptop unable to connect wired mouse , Error: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2025-10-09 11:50:11 [11@IL-HOI-279]
+Warning: an email was undeliverable to nancypandey6870@gmail.com with 4 retries remaining. Message: [GLPI #0000003] Ticket solved Laptop unable to connect wired mouse , Error: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2025-10-09 13:44:48 [@IL-HOI-279]
+Warning: an email was undeliverable to nancypandey6870@gmail.com with 4 retries remaining. Message: [GLPI #0000003] Closing of the ticket Laptop unable to connect wired mouse , Error: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2025-10-09 13:44:49 [@IL-HOI-279]
+Warning: an email was undeliverable to nancypandey6870@gmail.com with 4 retries remaining. Message: [GLPI #0000003] New followup Laptop unable to connect wired mouse , Error: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2025-10-09 13:44:50 [@IL-HOI-279]
+Warning: an email was undeliverable to user1.indore@jaipuria.ac.in with 1 retries remaining. Message: [GLPI #0000002] New ticket Laptop stuck mostly, Error: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2025-10-09 13:44:51 [@IL-HOI-279]
+Warning: an email was undeliverable to user3.indore@jaipuria.ac.in with 1 retries remaining. Message: [GLPI #0000002] New ticket Laptop stuck mostly, Error: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2025-10-09 13:44:52 [@IL-HOI-279]
+Warning: an email was undeliverable to user1.indore@jaipuria.ac.in with 2 retries remaining. Message: [GLPI #0000003] New ticket Laptop unable to connect wired mouse , Error: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2025-10-09 13:44:53 [@IL-HOI-279]
+Warning: an email was undeliverable to user3.indore@jaipuria.ac.in with 2 retries remaining. Message: [GLPI #0000003] New ticket Laptop unable to connect wired mouse , Error: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2025-10-09 13:44:54 [@IL-HOI-279]
+Warning: an email was undeliverable to technician1.indore@jaipuria.ac.in with 2 retries remaining. Message: [GLPI #0000003] New user in assignees Laptop unable to connect wired mouse , Error: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2025-10-09 13:44:55 [@IL-HOI-279]
+Warning: an email was undeliverable to nancypandey6870@gmail.com with 3 retries remaining. Message: [GLPI #0000003] New followup Laptop unable to connect wired mouse , Error: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2025-10-09 13:44:55 [@IL-HOI-279]
+Warning: an email was undeliverable to nancypandey6870@gmail.com with 3 retries remaining. Message: [GLPI #0000003] Ticket solved Laptop unable to connect wired mouse , Error: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2025-10-10 06:36:58 [11@IL-HOI-279]
+Warning: an email was undeliverable to nancypandey6870@gmail.com with 3 retries remaining. Message: [GLPI #0000003] Closing of the ticket Laptop unable to connect wired mouse , Error: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2025-10-10 06:36:59 [11@IL-HOI-279]
+Warning: an email was undeliverable to nancypandey6870@gmail.com with 3 retries remaining. Message: [GLPI #0000003] New followup Laptop unable to connect wired mouse , Error: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2025-10-10 06:37:00 [11@IL-HOI-279]
+Warning: an email was undeliverable to user1.indore@jaipuria.ac.in with 0 retries remaining. Message: [GLPI #0000002] New ticket Laptop stuck mostly, Error: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2025-10-10 06:37:00 [11@IL-HOI-279]
+Fatal error: giving up delivery of email to user1.indore@jaipuria.ac.in: [GLPI #0000002] New ticket Laptop stuck mostly
+2025-10-10 06:37:01 [11@IL-HOI-279]
+Warning: an email was undeliverable to user3.indore@jaipuria.ac.in with 0 retries remaining. Message: [GLPI #0000002] New ticket Laptop stuck mostly, Error: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2025-10-10 06:37:01 [11@IL-HOI-279]
+Fatal error: giving up delivery of email to user3.indore@jaipuria.ac.in: [GLPI #0000002] New ticket Laptop stuck mostly
+2025-10-10 06:37:02 [11@IL-HOI-279]
+Warning: an email was undeliverable to user1.indore@jaipuria.ac.in with 1 retries remaining. Message: [GLPI #0000003] New ticket Laptop unable to connect wired mouse , Error: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2025-10-10 06:37:04 [11@IL-HOI-279]
+Warning: an email was undeliverable to user3.indore@jaipuria.ac.in with 1 retries remaining. Message: [GLPI #0000003] New ticket Laptop unable to connect wired mouse , Error: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2025-10-10 06:37:05 [11@IL-HOI-279]
+Warning: an email was undeliverable to technician1.indore@jaipuria.ac.in with 1 retries remaining. Message: [GLPI #0000003] New user in assignees Laptop unable to connect wired mouse , Error: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2025-10-10 06:37:05 [11@IL-HOI-279]
+Warning: an email was undeliverable to nancypandey6870@gmail.com with 2 retries remaining. Message: [GLPI #0000003] New followup Laptop unable to connect wired mouse , Error: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2025-10-10 06:37:06 [11@IL-HOI-279]
+Warning: an email was undeliverable to nancypandey6870@gmail.com with 2 retries remaining. Message: [GLPI #0000003] Ticket solved Laptop unable to connect wired mouse , Error: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2025-10-13 08:03:39 [21@IL-HOI-279]
+Warning: an email was undeliverable to nancypandey6870@gmail.com with 2 retries remaining. Message: [GLPI #0000003] Closing of the ticket Laptop unable to connect wired mouse , Error: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2025-10-13 08:03:39 [21@IL-HOI-279]
+Warning: an email was undeliverable to nancypandey6870@gmail.com with 2 retries remaining. Message: [GLPI #0000003] New followup Laptop unable to connect wired mouse , Error: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2025-10-13 08:03:43 [21@IL-HOI-279]
+Warning: an email was undeliverable to user1.indore@jaipuria.ac.in with 0 retries remaining. Message: [GLPI #0000003] New ticket Laptop unable to connect wired mouse , Error: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2025-10-13 08:03:43 [21@IL-HOI-279]
+Fatal error: giving up delivery of email to user1.indore@jaipuria.ac.in: [GLPI #0000003] New ticket Laptop unable to connect wired mouse 
+2025-10-13 08:03:44 [21@IL-HOI-279]
+Warning: an email was undeliverable to user3.indore@jaipuria.ac.in with 0 retries remaining. Message: [GLPI #0000003] New ticket Laptop unable to connect wired mouse , Error: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2025-10-13 08:03:44 [21@IL-HOI-279]
+Fatal error: giving up delivery of email to user3.indore@jaipuria.ac.in: [GLPI #0000003] New ticket Laptop unable to connect wired mouse 
+2025-10-13 08:03:45 [21@IL-HOI-279]
+Warning: an email was undeliverable to technician1.indore@jaipuria.ac.in with 0 retries remaining. Message: [GLPI #0000003] New user in assignees Laptop unable to connect wired mouse , Error: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2025-10-13 08:03:45 [21@IL-HOI-279]
+Fatal error: giving up delivery of email to technician1.indore@jaipuria.ac.in: [GLPI #0000003] New user in assignees Laptop unable to connect wired mouse 
+2025-10-13 08:03:46 [21@IL-HOI-279]
+Warning: an email was undeliverable to nancypandey6870@gmail.com with 1 retries remaining. Message: [GLPI #0000003] New followup Laptop unable to connect wired mouse , Error: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2025-10-13 08:03:47 [21@IL-HOI-279]
+Warning: an email was undeliverable to nancypandey6870@gmail.com with 1 retries remaining. Message: [GLPI #0000003] Ticket solved Laptop unable to connect wired mouse , Error: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2025-10-15 08:01:40 [11@IL-HOI-279]
+Warning: an email was undeliverable to nancypandey6870@gmail.com with 1 retries remaining. Message: [GLPI #0000003] Closing of the ticket Laptop unable to connect wired mouse , Error: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2025-10-15 08:01:41 [11@IL-HOI-279]
+Warning: an email was undeliverable to nancypandey6870@gmail.com with 1 retries remaining. Message: [GLPI #0000003] New followup Laptop unable to connect wired mouse , Error: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2025-10-15 08:01:42 [11@IL-HOI-279]
+Warning: an email was undeliverable to nancypandey6870@gmail.com with 0 retries remaining. Message: [GLPI #0000003] New followup Laptop unable to connect wired mouse , Error: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2025-10-15 08:01:42 [11@IL-HOI-279]
+Fatal error: giving up delivery of email to nancypandey6870@gmail.com: [GLPI #0000003] New followup Laptop unable to connect wired mouse 
+2025-10-15 08:01:42 [11@IL-HOI-279]
+Warning: an email was undeliverable to nancypandey6870@gmail.com with 0 retries remaining. Message: [GLPI #0000003] Ticket solved Laptop unable to connect wired mouse , Error: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2025-10-15 08:01:42 [11@IL-HOI-279]
+Fatal error: giving up delivery of email to nancypandey6870@gmail.com: [GLPI #0000003] Ticket solved Laptop unable to connect wired mouse 
+2025-11-03 10:33:21 [@IL-HOI-279]
+Warning: an email was undeliverable to nancypandey6870@gmail.com with 0 retries remaining. Message: [GLPI #0000003] Closing of the ticket Laptop unable to connect wired mouse , Error: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2025-11-03 10:33:21 [@IL-HOI-279]
+Fatal error: giving up delivery of email to nancypandey6870@gmail.com: [GLPI #0000003] Closing of the ticket Laptop unable to connect wired mouse 
+2025-11-03 10:33:22 [@IL-HOI-279]
+Warning: an email was undeliverable to nancypandey6870@gmail.com with 0 retries remaining. Message: [GLPI #0000003] New followup Laptop unable to connect wired mouse , Error: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2025-11-03 10:33:22 [@IL-HOI-279]
+Fatal error: giving up delivery of email to nancypandey6870@gmail.com: [GLPI #0000003] New followup Laptop unable to connect wired mouse 

@@ -1,0 +1,128 @@
+2025-10-06 15:27:58 [@IL-HOI-279]
+[login] 3: glpi log in from IP ::1
+2025-10-06 16:15:43 [@IL-HOI-279]
+[login] 3: Failed login for  from IP ::1
+2025-10-06 16:16:08 [@IL-HOI-279]
+[login] 3: glpi login from IP ::1
+2025-10-06 16:49:26 [@IL-HOI-279]
+[login] 3: amit.delhi login from IP ::1
+2025-10-06 16:50:05 [@IL-HOI-279]
+[login] 3: sunil.delhi login from IP ::1
+2025-10-06 16:50:34 [@IL-HOI-279]
+[login] 3: Failed login for  from IP ::1
+2025-10-06 16:51:07 [@IL-HOI-279]
+[login] 3: nainsi.delhi log in from IP ::1
+2025-10-07 11:35:33 [@IL-HOI-279]
+[login] 3: nainsi.delhi log in from IP ::1
+2025-10-07 11:36:02 [@IL-HOI-279]
+[login] 3: glpi login from IP ::1
+2025-10-07 11:43:04 [@IL-HOI-279]
+[login] 3: amit.delhi login from IP ::1
+2025-10-07 11:44:16 [@IL-HOI-279]
+[login] 3: sunil.delhi login from IP ::1
+2025-10-07 12:13:59 [2@IL-HOI-279]
+[setup] 3: glpi edited the emails notifications configuration
+2025-10-07 12:24:39 [2@IL-HOI-279]
+[setup] 3: glpi edited the emails notifications configuration
+2025-10-07 12:30:14 [2@IL-HOI-279]
+[setup] 3: glpi edited the emails notifications configuration
+2025-10-07 12:55:57 [@IL-HOI-279]
+[login] 3: Failed login for sauresh.mehrotra@jaipuria.ac.in from IP ::1
+2025-10-07 12:56:56 [@IL-HOI-279]
+[login] 3: sauresh.mehrotra login from IP ::1
+2025-10-07 13:38:03 [@IL-HOI-279]
+[login] 3: nainsi.delhi log in from IP 127.0.0.1
+2025-10-07 13:39:04 [@IL-HOI-279]
+[login] 3: Failed login for  from IP ::1
+2025-10-07 14:00:32 [@IL-HOI-279]
+[login] 3: sauresh.mehrotra log in from IP 127.0.0.1
+2025-10-07 19:58:48 [@IL-HOI-279]
+[login] 3: sauresh.mehrotra log in from IP 127.0.0.1
+2025-10-08 07:36:52 [@IL-HOI-279]
+[login] 3: glpi login from IP ::1
+2025-10-08 07:43:04 [@IL-HOI-279]
+[login] 3: sauresh.mehrotra log in from IP 127.0.0.1
+2025-10-08 08:05:53 [@IL-HOI-279]
+[login] 3: user2.lucknow login from IP 127.0.0.1
+2025-10-08 08:07:43 [@IL-HOI-279]
+[login] 3: user3.lucknow login from IP 127.0.0.1
+2025-10-08 08:08:45 [@IL-HOI-279]
+[login] 3: user1.lucknow login from IP 127.0.0.1
+2025-10-08 08:22:51 [@IL-HOI-279]
+[login] 3: sunil.delhi login from IP ::1
+2025-10-08 08:57:54 [@IL-HOI-279]
+[login] 3: user1.lucknow login from IP 127.0.0.1
+2025-10-08 09:00:23 [@IL-HOI-279]
+[login] 3: user1.indore login from IP 127.0.0.1
+2025-10-08 10:08:13 [@IL-HOI-279]
+[login] 3: user3.indore login from IP 127.0.0.1
+2025-10-08 10:12:58 [@IL-HOI-279]
+[login] 3: user2.indore login from IP 127.0.0.1
+2025-10-08 10:47:39 [@IL-HOI-279]
+[login] 3: sauresh.mehrotra log in from IP 127.0.0.1
+2025-10-08 13:20:03 [@IL-HOI-279]
+[login] 3: technician1.indore log in from IP ::1
+2025-10-09 08:14:33 [@IL-HOI-279]
+[login] 3: user3.indore login from IP 127.0.0.1
+2025-10-09 09:07:40 [@IL-HOI-279]
+[login] 3: sauresh.mehrotra log in from IP 127.0.0.1
+2025-10-09 09:29:23 [@IL-HOI-279]
+[login] 3: user1.indore login from IP 127.0.0.1
+2025-10-09 09:54:53 [@IL-HOI-279]
+[login] 3: Failed login for  from IP ::1
+2025-10-09 11:54:22 [11@IL-HOI-279]
+[setup] [Plugin 98] 3: Plugin Single Sign-on has been installed by mehrotra sauresh (11).
+2025-10-09 11:57:06 [@IL-HOI-279]
+[login] 3: Failed login for Technician1 from IP 127.0.0.1
+2025-10-09 11:57:30 [@IL-HOI-279]
+[login] 3: sauresh.mehrotra log in from IP 127.0.0.1
+2025-10-09 12:01:57 [11@IL-HOI-279]
+[setup] [Plugin 101] 3: Plugin Single Sign-on has been activated by mehrotra sauresh (11).
+2025-10-09 13:30:37 [@IL-HOI-279]
+[login] 3: sauresh.mehrotra log in from IP 127.0.0.1
+2025-10-09 13:35:52 [@IL-HOI-279]
+[login] 3: sauresh.mehrotra log in from IP 127.0.0.1
+2025-10-09 13:44:59 [@IL-HOI-279]
+[login] 3: sauresh.mehrotra log in from IP 127.0.0.1
+2025-10-09 15:39:46 [@IL-HOI-279]
+[login] 3: user1.indore login from IP 127.0.0.1
+2025-10-09 15:39:57 [@IL-HOI-279]
+[login] 3: user2.indore login from IP 127.0.0.1
+2025-10-09 15:41:18 [@IL-HOI-279]
+[login] 3: user1.lucknow log in from IP ::1
+2025-10-10 08:28:21 [@IL-HOI-279]
+[login] 3: sauresh.mehrotra log in from IP 127.0.0.1
+2025-10-10 12:38:52 [@IL-HOI-279]
+[login] 3: user1.indore login from IP 127.0.0.1
+2025-10-13 06:08:27 [@IL-HOI-279]
+[login] 3: user1.indore login from IP 127.0.0.1
+2025-10-13 11:32:36 [@IL-HOI-279]
+[login] 3: sauresh.mehrotra log in from IP 127.0.0.1
+2025-10-13 12:07:48 [@IL-HOI-279]
+[login] 3: sauresh.mehrotra log in from IP 127.0.0.1
+2025-10-13 12:25:53 [11@IL-HOI-279]
+[setup] [Plugin 114] 3: Plugin Data injection has been installed by mehrotra sauresh (11).
+2025-10-13 12:25:57 [11@IL-HOI-279]
+[setup] [Plugin 115] 3: Plugin Data injection has been installed by mehrotra sauresh (11).
+2025-10-13 12:26:06 [11@IL-HOI-279]
+[setup] [Plugin 116] 3: Plugin Data injection has been activated by mehrotra sauresh (11).
+2025-10-13 12:26:09 [11@IL-HOI-279]
+[setup] [Plugin 117] 3: Plugin Data injection has been activated by mehrotra sauresh (11).
+2025-10-14 08:58:58 [@IL-HOI-279]
+[login] 3: Failed login for sauresh_mahrotra from IP ::1
+2025-10-14 09:00:29 [@IL-HOI-279]
+[login] 3: sauresh.mehrotra log in from IP ::1
+2025-10-14 09:01:29 [@IL-HOI-279]
+[login] 3: Failed login for  from IP 127.0.0.1
+2025-10-14 09:02:49 [@IL-HOI-279]
+[login] 3: sauresh.mehrotra log in from IP 127.0.0.1
+2025-10-15 09:35:24 [@IL-HOI-279]
+[login] 3: user2.indore login from IP 127.0.0.1
+2025-10-15 09:35:51 [@IL-HOI-279]
+[login] 3: sauresh.mehrotra login from IP 127.0.0.1
+2025-10-15 09:36:59 [@IL-HOI-279]
+[login] 3: sauresh.mehrotra login from IP 127.0.0.1
+2025-11-03 10:33:37 [@IL-HOI-279]
+[login] 3: Failed login for Indore_Admin from IP ::1
+2025-11-03 10:35:30 [@IL-HOI-279]
+[login] 3: sauresh.mehrotra log in from IP ::1

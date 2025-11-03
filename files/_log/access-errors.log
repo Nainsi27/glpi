@@ -1,0 +1,56 @@
+2025-10-06 16:51:11 [7@IL-HOI-279]
+User ID: 7 tried to access or perform an action on /glpi/front/user.php with insufficient rights. Additional information: User is missing the 1 (READ) right for user
+	Stack Trace:
+		D:\nainsixampp\xampp\htdocs\glpi\src\Session.php:1177 displayRightError()
+		D:\nainsixampp\xampp\htdocs\glpi\front\user.php:38 checkRight()
+2025-10-06 18:04:49 [7@IL-HOI-279]
+User ID: 7 tried to access or perform an action on /glpi/front/user.php with insufficient rights. Additional information: User is missing the 1 (READ) right for user
+	Stack Trace:
+		D:\nainsixampp\xampp\htdocs\glpi\src\Session.php:1177 displayRightError()
+		D:\nainsixampp\xampp\htdocs\glpi\front\user.php:38 checkRight()
+2025-10-07 11:35:39 [7@IL-HOI-279]
+User ID: 7 tried to access or perform an action on /glpi/front/profile.form.php?id=10 with insufficient rights. Additional information: User is missing the 1 (READ) right for profile
+	Stack Trace:
+		D:\nainsixampp\xampp\htdocs\glpi\src\Session.php:1177 displayRightError()
+		D:\nainsixampp\xampp\htdocs\glpi\front\profile.form.php:40 checkRight()
+2025-10-07 12:04:05 [9@IL-HOI-279]
+User ID: 9 tried to access or perform an action on /glpi/front/group_user.form.php with insufficient rights. Additional information: User failed a can* method check for right 4 (CREATE) on item Type: Group_User ID: -1
+	Stack Trace:
+		D:\nainsixampp\xampp\htdocs\glpi\src\CommonDBTM.php:3054 displayRightError()
+		D:\nainsixampp\xampp\htdocs\glpi\front\group_user.form.php:49 check()
+2025-10-08 10:08:16 [23@IL-HOI-279]
+User ID: 23 tried to access or perform an action on /glpi/front/itilcategory.form.php with insufficient rights. Additional information: No additional information given
+	Stack Trace:
+		D:\nainsixampp\xampp\htdocs\glpi\front\dropdown.common.form.php:49 displayRightError()
+		D:\nainsixampp\xampp\htdocs\glpi\front\itilcategory.form.php:39 include()
+2025-10-08 10:13:01 [22@IL-HOI-279]
+User ID: 22 tried to access or perform an action on /glpi/front/itilcategory.form.php with insufficient rights. Additional information: No additional information given
+	Stack Trace:
+		D:\nainsixampp\xampp\htdocs\glpi\front\dropdown.common.form.php:49 displayRightError()
+		D:\nainsixampp\xampp\htdocs\glpi\front\itilcategory.form.php:39 include()
+2025-10-08 13:05:02 [23@IL-HOI-279]
+CSRF check failed for User ID: 23 at /glpi/front/tracking.injector.php
+2025-10-09 09:54:28 [29@IL-HOI-279]
+User ID: 29 tried to access or perform an action on /glpi/front/authmail.form.php with insufficient rights. Additional information: User is missing the 2 (Update) right for config
+	Stack Trace:
+		D:\nainsixampp\xampp\htdocs\glpi\src\Session.php:1177 displayRightError()
+		D:\nainsixampp\xampp\htdocs\glpi\front\authmail.form.php:38 checkRight()
+2025-10-10 08:23:30 [@IL-HOI-279]
+CSRF check failed for User ID:  at /glpi/ajax/dashboard.php
+2025-10-10 08:23:33 [@IL-HOI-279]
+CSRF check failed for User ID:  at /glpi/ajax/dashboard.php
+2025-10-14 10:07:37 [11@IL-HOI-279]
+CSRF check failed for User ID: 11 at /glpi/plugins/datainjection/front/model.form.php
+2025-10-15 09:34:56 [@IL-HOI-279]
+CSRF check failed for User ID:  at /glpi/plugins/datainjection/ajax/dropdownChooseField.php
+2025-10-15 09:35:29 [22@IL-HOI-279]
+User ID: 22 tried to access or perform an action on /glpi/plugins/datainjection/front/model.form.php?id=1 with insufficient rights. Additional information: User failed a global can* method check for right 1 (READ) on item Type: PluginDatainjectionModel
+	Stack Trace:
+		D:\nainsixampp\xampp\htdocs\glpi\src\CommonDBTM.php:3104 displayRightError()
+		D:\nainsixampp\xampp\htdocs\glpi\plugins\datainjection\front\model.form.php:42 checkGlobal()
+2025-10-15 09:46:53 [@IL-HOI-279]
+CSRF check failed for User ID:  at /glpi/front/login.php
+2025-10-15 09:47:19 [@IL-HOI-279]
+CSRF check failed for User ID:  at /glpi/front/login.php
+2025-10-15 09:48:46 [@IL-HOI-279]
+CSRF check failed for User ID:  at /glpi/front/login.php
